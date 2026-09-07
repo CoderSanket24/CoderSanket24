@@ -12,7 +12,7 @@
 
 ## 👨‍💻 About Me & Interests
 
-* 🔭 **Currently Building:** Wildlife Sanctuary Database Management System.
+* 🔭 **Currently Building:** Middleware for SQL join query optimization using RL.
 * 🌱 **Currently Learning:** Backend development with Spring Boot.
 * 🎯 **Focus Areas:** Backend Engineering, Scalable Systems, and AI-integrated applications.
 * 🤝 **Open to Collaborating On:** Open-source innovations, AI backend systems, and high-impact hackathons.
