@@ -16,7 +16,7 @@
 * 🌱 **Currently Learning:** Backend development with Spring Boot.
 * 🎯 **Focus Areas:** Backend Engineering, Scalable Systems, and AI-integrated applications.
 * 🤝 **Open to Collaborating On:** Open-source innovations, AI backend systems, and high-impact hackathons.
-* 💬 **Ask Me About:** Java & backend development, migrating development environments, AI project building, or my project **Agroassist** (Voice-Enabled Multilingual NLP Chatbot for Agriculture).
+* 💬 **Ask Me About:** Java & backend development, AI project building, or my project **Agroassist** (Voice-Enabled Multilingual NLP Chatbot for Agriculture).
 
 ---
 
@@ -93,5 +93,5 @@
 <br>
 
 <div align="center">
-  <i>⭐️ Targeting high-impact engineering roles where AI meets finance. ⭐️</i>
+  <i>⭐️ Targeting high-impact engineering roles where AI meets Backend. ⭐️</i>
 </div>
