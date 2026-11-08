@@ -12,7 +12,7 @@
 
 ## 👨‍💻 About Me & Interests
 
-* 🔭 **Currently Building:** Middleware for SQL join query optimization using RL.
+* 🔭 **Currently Building:** A Safe Middleware for SQL join query optimization using RL.
 * 🌱 **Currently Learning:** Backend development with Spring Boot.
 * 🎯 **Focus Areas:** Backend Engineering, Scalable Systems, and AI-integrated applications.
 * 🤝 **Open to Collaborating On:** Open-source innovations, AI backend systems, and high-impact hackathons.
@@ -73,8 +73,6 @@
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=CoderSanket24&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-  <br><br>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=CoderSanket24&theme=tokyo-night" alt="GitHub Activity Graph" width="100%" />
 </div>
 
 ---
