@@ -7,7 +7,7 @@
 *3rd-year B.Tech student in **Artificial Intelligence & Machine Learning at VIT Pune**, building **scalable backend systems**, **database middleware**, and **AI-driven applications**.*
 
 <p>
-  <a href="https://codewithsanket.site">
+  <a href="https://sanketbotre.netlify.app">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/sanket-botre-568a44320">
