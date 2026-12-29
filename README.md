@@ -4,7 +4,7 @@
 
 ### Backend Engineering • Database Internals • Applied AI
 
-*3rd-year B.Tech student in **Artificial Intelligence & Machine Learning at VIT Pune**, building **scalable backend systems**, **database middleware**, and **AI-driven applications**.*
+*I’m a third-year B.Tech student in **Computer Science and Engineering (AI & ML) at VIT Pune**. I build **Java backends** and **AI applications** for problems in agriculture and road maintenance.*
 
 <p>
   <a href="https://sanketbotre.netlify.app">
@@ -30,11 +30,11 @@
 
 ## 👨‍💻 About Me
 
-- 🔭 **Currently Building:** An RL-powered safe middleware for PostgreSQL join query optimization and a custom Layer-7 Load Balancer in Java.
-- 🌱 **Currently Exploring:** Distributed systems, database internals, and production backend architecture with **Spring Boot**.
-- 🎯 **Core Focus:** Backend Engineering, DevOps, Scalable Systems, and Applied AI.
-- 🤝 **Open to Collaborating On:** Open-source backend/developer tools, AI-integrated systems, and hackathons.
-- 💬 **Ask Me About:** Java & backend engineering, Linux dev environments, PostgreSQL, or **AgroAssist** (Voice-Enabled Multilingual NLP Chatbot for Agriculture).
+- 🔭 **Recent Work:** I built the retrieval pipeline for **AgroAssist** and trained its crop disease detection models.
+- 🌱 **Currently Exploring:** Generative AI, **PyTorch** and **TensorFlow**.
+- 🎯 **Core Focus:** Java services, REST APIs, relational database design and applied AI.
+- 🤝 **Open To:** Internships and collaborations in backend development and AI engineering.
+- 💬 **Ask Me About:** How AgroAssist checks its sources or how Railway-OS handles competing seat requests.
 
 ---
 
@@ -42,17 +42,17 @@
 
 | Project | Description | Core Tech |
 | :--- | :--- | :--- |
-| **RL SQL Query Optimizer** | Safe query-optimization middleware for PostgreSQL using PPO, AST-based SQL firewalling, and `pg_hint_plan`. | `Python` `PostgreSQL` `RL` |
-| **Layer-7 Load Balancer** | Custom HTTP/1.1 load balancer and distributed health monitor built from scratch with raw sockets, rate limiting, and WAF. | `Java` `Spring Boot` `PostgreSQL` |
-| **AgroAssist** | Voice-enabled multilingual agricultural advisory chatbot powered by vector search and NLP. | `FastAPI` `MongoDB Atlas` `React Native` |
+| **[AgroAssist](https://github.com/CoderSanket24/Agroassist)** | Answers crop questions in English using retrieved sources and analyzes leaf photos for signs of disease. | `Spring Boot` `MongoDB Atlas` `FastAPI` |
+| **[Wildlife Sanctuary DBMS](https://github.com/CoderSanket24/wildlife-sanctuary-dbms)** | Tracks animal health records and checks enclosure capacity using PostgreSQL triggers. | `PostgreSQL` `Prisma` `Express` |
+| **[Railway-OS](https://github.com/CoderSanket24/railway-booking-system)** | Shows how scheduling, locking and Banker’s algorithm affect railway bookings. | `Java` `Spring Boot` `MySQL` |
 
 ---
 
 ## 🏆 Highlights
 
-- 🏅 **3x Hackathon Winner** — including 1st Place at iSIH and national recognition in the VOIS & Edunet Marathon.
-- 📄 **Published Researcher** — IEEE Xplore author (AI-based pothole detection) and conference presenter for AgroAssist.
-- 🌐 **Open Source & Community** — Contributor in GirlScript Summer of Code (GSSoC '26) and Web Dev Coordinator at IEEE CIS.
+- 🏅 **VOIS Innovation Marathon 2.0** — Our three-person team won ₹2,00,000 for [EcoTrack](https://github.com/CoderSanket24/EcoTrack). I built the Django backend and connected current and voltage sensors to an ESP32.
+- 📄 **Published Research** — I co-authored the [UrbanFlow paper](https://ieeexplore.ieee.org/document/11459660), trained the YOLOv8 model and developed the backend. [Pothole Tracker](https://github.com/CoderSanket24/pothole-tracker) is the updated implementation.
+- 🌐 **Research Internship** — I worked on EcoTrack with my teammates during a two-month research internship with the IEEE Pune Section in 2026.
 
 ---
 
@@ -102,7 +102,6 @@
 
 <div align="center">
   <img height="170em" src="https://github-readme-streak-stats.herokuapp.com/?user=CoderSanket24&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CoderSanket24&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
 
 <br>
